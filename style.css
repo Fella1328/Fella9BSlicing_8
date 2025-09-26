@@ -1,0 +1,156 @@
+.desktop {
+  background-color: #823c3c;
+  width: 100%;
+  min-width: 2636px;
+  min-height: 1862px;
+  position: relative;
+}
+
+.desktop .text-wrapper {
+  position: absolute;
+  top: -22px;
+  left: 0;
+  width: 1718px;
+  font-family: "Kalnia-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 96px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rendang {
+  position: absolute;
+  top: 238px;
+  left: 1617px;
+  width: 1019px;
+  height: 693px;
+  aspect-ratio: 1.78;
+  object-fit: cover;
+}
+
+.desktop .rectangle {
+  position: absolute;
+  top: 931px;
+  left: 0;
+  width: 2636px;
+  height: 931px;
+  object-fit: cover;
+}
+
+.desktop .div {
+  position: absolute;
+  top: 346px;
+  left: 0;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .img {
+  position: absolute;
+  top: 768px;
+  left: 926px;
+  width: 346px;
+  height: 73px;
+}
+
+.desktop .rectangle-2 {
+  position: absolute;
+  top: 585px;
+  left: 54px;
+  width: 391px;
+  height: 79px;
+  background-color: #ffffff;
+}
+
+.desktop .text-wrapper-2 {
+  position: absolute;
+  top: 596px;
+  left: 117px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #c26f70;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-3 {
+  position: absolute;
+  top: 3px;
+  left: 1958px;
+  width: 215px;
+  height: 52px;
+  background-color: #d9d9d9;
+}
+
+.desktop .text-wrapper-3 {
+  position: absolute;
+  top: 0;
+  left: 1975px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #0d0d0d;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-4 {
+  position: absolute;
+  top: -2px;
+  left: 2235px;
+  width: 229px;
+  height: 57px;
+  background-color: #d9d9d9;
+}
+
+.desktop .text-wrapper-4 {
+  position: absolute;
+  top: -3px;
+  left: 2269px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .p {
+  position: absolute;
+  top: 983px;
+  left: 54px;
+  width: 981px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .recipe-main {
+  position: absolute;
+  top: 1401px;
+  left: 584px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-5 {
+  position: absolute;
+  top: 1385px;
+  left: 2519px;
+  width: 100px;
+  height: 100px;
+  background-color: #d9d9d9;
+}
